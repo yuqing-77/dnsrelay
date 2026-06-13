@@ -1,0 +1,19 @@
+# 编译产物
+*.exe
+*.obj
+*.o
+*.out
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude
+.claude/
